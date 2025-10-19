@@ -12,7 +12,7 @@ Contributors: Ted Yeung
 
 # How tos
 ## First Load SSM
-To load your SSM into the viewer for the first time, use New Dialogue from drop-down menu, File > New
+To load your SSM into the viewer for the first time, use New Dialog from drop-down menu, File > New
 Then open your pc and mean mesh files:
 
 
@@ -24,12 +24,12 @@ To save your SSM configuration, use the drop-down menu, File > Save
 ![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114022%20(save).png)
 
 ## Load saved SSM configuration
-To load your SSM configuration into the viewer, use Open Dialogue from drop-down menu, File > Open
+To load your SSM configuration into the viewer, use Open Dialog from drop-down menu, File > Open
 
 ![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114147(open%20ssm).png)
 
 ## Edit the Mesh Visual Properties
-You can change the colour and opacity of the mesh as well as add a static mean mesh to compare the shape change.
+You can change the colour and opacity of the mesh as well as add a static mean mesh to compare the shape change using the Preference Dialog in the Edit dropdown menu.
 
 ![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114941%20(preferences).png)
 
