@@ -3,16 +3,19 @@ Gias3 visualiser not working, Don't Panic! MMG presents a ssm visualiser built f
 
 Contributors: Ted Yeung
 
-## Requirements
+# Requirements
 
-* Windows 11 (might work on linux but haven't tested it)
+* Windows 11 (might work on Linux, but haven't tested it)
 * Python >= 3.12
 * MMG's PTB package
 * pyinstaller for building the GUI (use the pip version **not **the conda version)
 
-### General Issues
+# How tos
 
-* Some UI element may not display correctly on different screens
+# Issues
+## General Issues
 
-### Build Issues
+* Some UI elements may not display correctly on different scaled screens
+
+## Build Issues
 * Currently, pymeshlab has build issues with pyinstaller, which causes warnings on program start, but these can be ignored as the visualiser does not use pymeshlab at the moment.
