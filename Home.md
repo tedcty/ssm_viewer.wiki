@@ -11,6 +11,22 @@ Contributors: Ted Yeung
 * pyinstaller for building the GUI (use the pip version **not **the conda version)
 
 # How tos
+## First Load SSM
+To load your SSM into the viewer for the first time, use New Dialogue from drop-down menu, File > New
+Then open your pc and mean mesh files:
+
+
+![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20112443(new).png)
+
+## Save SSM
+To save your SSM configuration, use the drop-down menu, File > Save
+
+![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114022%20(save).png)
+
+## Load saved SSM configuration
+To load your SSM configuration into the viewer, use Open Dialogue from drop-down menu, File > Open
+
+![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114147(open%20ssm).png)
 
 # Issues
 ## General Issues
@@ -18,4 +34,4 @@ Contributors: Ted Yeung
 * Some UI elements may not display correctly on different scaled screens
 
 ## Build Issues
-* Currently, pymeshlab has build issues with pyinstaller, which causes warnings on program start, but these can be ignored as the visualiser does not use pymeshlab at the moment.
+* None at the moment
