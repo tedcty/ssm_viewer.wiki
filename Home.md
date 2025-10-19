@@ -28,6 +28,11 @@ To load your SSM configuration into the viewer, use Open Dialogue from drop-down
 
 ![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114147(open%20ssm).png)
 
+## Edit the Mesh Visual Properties
+You can change the colour and opacity of the mesh as well as add a static mean mesh to compare the shape change.
+
+![alt](https://github.com/tedcty/ssm_viewer/blob/main/doc/images/Screenshot%202025-10-20%20114941%20(preferences).png)
+
 # Issues
 ## General Issues
 
