@@ -8,7 +8,7 @@ Contributors: Ted Yeung
 * Windows 11 (might work on Linux, but haven't tested it)
 * Python >= 3.12
 * MMG's PTB package
-* pyinstaller for building the GUI (use the pip version **not **the conda version)
+* pyinstaller for building the GUI (use the pip version **not** the conda version)
 
 # How tos
 ## First Load SSM
